@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+      <!-- Google Fonts -->
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+      <!-- Font Awesome -->
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+      <!-- Main CSS -->
+      <link rel="stylesheet" href="style.css">
+      <!-- jsPDF for Download Feature -->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+     <!-- Header -->
+     <header id="header">
+        <nav class="navbar">
+            <div class="logo">
+                <i class="fa-solid fa-earth-americas"></i> Wonders<span class="highlight">World</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#wonders">The Wonders</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#travel">Travel</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="mobile-toggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-slider" id="hero-slider">
+            <!-- Slides injected by JS -->
+        </div>
+        <div class="hero-overlay">
+            <div class="hero-content">
+                <h1 class="hero-title">Discover the Unseen</h1>
+                <p class="hero-subtitle">Journey through history's greatest masterpieces.</p>
+                <a href="#wonders" class="btn btn-primary">Explore Now</a>
+            </div>
+        </div>
+    </section>
+    <script src="wow.js"></script>
+</body>
+</html>
